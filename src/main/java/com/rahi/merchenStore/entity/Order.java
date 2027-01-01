@@ -1,6 +1,5 @@
 package com.rahi.merchenStore.entity;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.*;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -13,6 +12,10 @@ import java.util.List;
 @Setter
 @Builder
 public class Order {
+
+    private Long id;
+    private String customerName;
+    private String customerEmail;
     private String status;
     @NotBlank(message="Product Name is Required")
     private BigDecimal totalPrice;
