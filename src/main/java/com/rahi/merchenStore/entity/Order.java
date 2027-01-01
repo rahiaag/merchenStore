@@ -20,5 +20,5 @@ public class Order {
     @NotBlank(message="Product Name is Required")
     private BigDecimal totalPrice;
     private LocalDateTime createdAt;
-    private List<Orderitem> orderItems;
+    private List<OrderItem> orderItems;
 }

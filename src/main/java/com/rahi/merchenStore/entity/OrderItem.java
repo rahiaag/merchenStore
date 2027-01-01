@@ -12,7 +12,7 @@ import java.math.BigDecimal;
 @Setter
 @Builder
 
-public class Orderitem {
+public class OrderItem {
 
         private Long id;
         @NotBlank(message="Product Name is Required")

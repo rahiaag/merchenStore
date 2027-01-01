@@ -23,6 +23,6 @@ public class Product {
         private BigDecimal price;
         private Integer stockQuantity;
         //@JsonIgnore
-    private List<Orderitem> orderItems;
+    private List<OrderItem> orderItems;
     }
 

@@ -1,7 +1,7 @@
 package com.rahi.merchenStore.dto;
 
 
-import com.rahi.merchenStore.entity.Orderitem;
+import com.rahi.merchenStore.entity.OrderItem;
 import jakarta.validation.*;
 import jakarta.validation.constraints.*;
 import lombok.Builder;
